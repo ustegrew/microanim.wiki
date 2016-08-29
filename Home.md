@@ -67,6 +67,7 @@ Internally, these will always be represented as a floating point number.
    0x2c7B
    ```
 * Binaries. Start with '0b' followed by a sequence of binary digits `01]`.
+
    ```
    0b0
    0b101
