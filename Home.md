@@ -176,7 +176,7 @@ array element will initialize all other unset elements before it to `null`.
     x[3] = 10           // x := [5, null, null, 10]
 
 
-Arrays can assigned to other arrays only.
+Arrays can be assigned to other arrays only.
 
     declare x[]
     declare y[]
