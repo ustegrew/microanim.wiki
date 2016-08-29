@@ -112,9 +112,10 @@ We recognize a small set of special characters, signified by an escape sequence.
    // Now x is ready to be used.
    ```
 
-* A newly declared variable is always initialized to `null`
+* A newly declared variable is always initialized to `null`.
 * Variables are weakly typed.
 * Variables can be part of expressions and statements.
+
    ```
    declare x                // x := null
    x = 5                    // x := 5               (number)
